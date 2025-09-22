@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Manajemen Pesanan Toko Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Sistem Manajemen Pesanan Toko Okeaja</h2>
+
+    <!-- Form tambah produk -->
+    <div>
+        <input type="text" id="namaProduk" placeholder="Nama Produk" autocomplete="off">
+        <input type="number" id="hargaProduk" placeholder="Harga" autocomplete="off">
+        <input type="number" id="stokProduk" placeholder="Stok" autocomplete="off">
+        <button onclick="tambahProduk()">Tambah Produk</button>
+    </div>
+
+    <!-- Form hapus produk -->
+    <div>
+        <input type="number" id="hapusId" placeholder="ID Produk">
+        <button onclick="hapusProduk()">Hapus Produk</button>
+    </div>
+
+    <!-- Daftar produk -->
+    <h3>Daftar Produk</h3>
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nama</th>
+            <th>Harga</th>
+            <th>Stok</th>
+        </tr>
+        </thead>
+        <tbody id="produkToko"></tbody>
+    </table>
+    
+    <script src="pesan.js"></script>
+</body>
+</html>
